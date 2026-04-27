@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:scons:scons:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools",
+      "python3-xml"
+    ],
+    "Requires": [
+      "python3",
+      "python3-xml"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/scons@4.9.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3edb323b7773a30b0fc7f9cf68f57997d862946579ac3951dddb712aa73d077b",
+  "metadata_format": 2,
+  "package_dir": "scons",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/scons.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "SCons-4.9.1.tar.gz",
+        "gost12": "fe595589c093304ae39726e90825db656ad73214cbfa146d703c3346deb643e5",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "SCons-4.9.1.tar.gz",
+        "remote_url": "https://downloads.sourceforge.net/scons/SCons-4.9.1.tar.gz",
+        "sha256": "e2d78aa56e4646e5dbaf50c0758c6d1e4b0418464d8d6d07a09beb6cf257538f",
+        "size": 3252098,
+        "token": "https://downloads.sourceforge.net/scons/SCons-4.9.1.tar.gz",
+        "wanted": "SCons-4.9.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.9.1-1",
+    "gost12": "bef8ae1a5766884c27e961bffccac03144230e494a712cbe1805a64a5f5b561b",
+    "license": "MIT",
+    "name_tag": "scons",
+    "preprocessed_sha256": "3a70e98b7188e7cf528d58d538f7e5aad41e89e7b5c7d6f0a152639d21a0334a",
+    "release": "1",
+    "sha256": "4a2d05e6a2b33c02cf8b4161d240c3170caf294ea72cb468573739ffa666c74e",
+    "summary": "SCons software construction tool",
+    "url": "https://sourceforge.net/projects/scons",
+    "version": "4.9.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net",
+      "sourceforge.net"
+    ]
+  }
+}

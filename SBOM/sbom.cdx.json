@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceforge.net/projects/scons"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "scons",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "scons"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.9.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4a2d05e6a2b33c02cf8b4161d240c3170caf294ea72cb468573739ffa666c74e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3edb323b7773a30b0fc7f9cf68f57997d862946579ac3951dddb712aa73d077b"
+        }
+      ],
+      "purl": "pkg:rpm/scons@4.9.1-1",
+      "type": "library",
+      "version": "4.9.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e2d78aa56e4646e5dbaf50c0758c6d1e4b0418464d8d6d07a09beb6cf257538f"
+        }
+      ],
+      "name": "SCons-4.9.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.sourceforge.net/scons/SCons-4.9.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "SCons-4.9.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceforge.net/projects/scons"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "scons",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "scons"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.9.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4a2d05e6a2b33c02cf8b4161d240c3170caf294ea72cb468573739ffa666c74e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3edb323b7773a30b0fc7f9cf68f57997d862946579ac3951dddb712aa73d077b"
+        }
+      ],
+      "purl": "pkg:rpm/scons@4.9.1-1",
+      "type": "library",
+      "version": "4.9.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

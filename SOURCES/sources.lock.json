@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "SCons-4.9.1.tar.gz",
+      "gost12": "fe595589c093304ae39726e90825db656ad73214cbfa146d703c3346deb643e5",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "SCons-4.9.1.tar.gz",
+      "remote_url": "https://downloads.sourceforge.net/scons/SCons-4.9.1.tar.gz",
+      "sha256": "e2d78aa56e4646e5dbaf50c0758c6d1e4b0418464d8d6d07a09beb6cf257538f",
+      "size": 3252098,
+      "token": "https://downloads.sourceforge.net/scons/SCons-4.9.1.tar.gz",
+      "wanted": "SCons-4.9.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "scons",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.9.1-1",
+    "name": "scons",
+    "release": "1",
+    "version": "4.9.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "scons.spec",
+    "gost12": "bef8ae1a5766884c27e961bffccac03144230e494a712cbe1805a64a5f5b561b",
+    "preprocessed_sha256": "3a70e98b7188e7cf528d58d538f7e5aad41e89e7b5c7d6f0a152639d21a0334a",
+    "sha256": "4a2d05e6a2b33c02cf8b4161d240c3170caf294ea72cb468573739ffa666c74e"
+  }
+}
